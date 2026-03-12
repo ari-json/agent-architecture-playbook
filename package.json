@@ -1,0 +1,21 @@
+{
+  "name": "agent-architecture-playbook",
+  "version": "1.0.0",
+  "description": "Reusable agent orchestration patterns extracted from 21 production services — sequential pipelines, trust-earning monitoring, email validation gates, weighted scoring, and structured uncertainty.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "example": "tsx examples/pvp-pipeline-example.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "tsx": "^4.19.0"
+  },
+  "license": "MIT"
+}
